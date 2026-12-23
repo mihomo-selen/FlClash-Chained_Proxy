@@ -161,3 +161,85 @@ function main(config) {
 FlClash 从 v0.9.6 起改用 [Concord 内核](https://github.com/concord-net/concord)，原教程的 mihomo 校验结果不适用。8 种组合已用示例订阅在 v0.9.7 对应的 Concord 源码上完成脚本执行和配置加载，全部通过，无警告。该校验在 Linux 上进行，为适配较旧的编译器调整过构建文件，且不包含 FlClash 应用设置的覆盖。
 
 本方案已在安卓真机上验证。不同机场和住宅代理的情况有差异，请仍按上面的步骤检查出口 IP 和泄漏。
+
+---
+
+# 🚀 AIR Kxsw
+### NETWORK & AI SOLUTIONS
+
+**让网络连接更简单，让 AI 应用触手可及。**
+
+提供代理客户端、稳定机场订阅、纯净 ISP 住宅 IP，以及 Claude、ChatGPT、Sora、Grok 等 AI 应用一站式安装配置服务。
+
+[![Telegram 频道](https://img.shields.io/badge/Telegram-频道公告-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Air_Kxsw)
+![免费代理客户端](https://img.shields.io/badge/Proxy-免费客户端-6366F1?style=for-the-badge)
+![ISP Residential IP](https://img.shields.io/badge/ISP-Residential%20IP-16A085?style=for-the-badge)
+![AI Solutions](https://img.shields.io/badge/AI-One%20Stop%20Service-8B5CF6?style=for-the-badge)
+
+---
+
+## 🌐 OUR SERVICES · 服务项目
+
+| 🌐 网络代理服务 | 🏠 ISP 住宅 IP |
+|:---|:---|
+| 提供常用网络代理工具及相关服务。 | 提供纯净 ISP 静态住宅 IP 相关服务。 |
+| - 🆓 免费代理客户端 | - 🏡 原生 ISP 住宅 IP |
+| - ⚡ 稳定机场订阅 | - 📍 日本静态住宅 IP |
+| - 🌍 多地区网络线路 | - 🔒 固定 IP 接入 |
+| - 🔧 客户端安装与配置 | - 🔗 代理链路搭建 |
+| - 🛠️ 节点调试与故障排查 | - 🔍 IP 质量与网络检测 |
+
+| 🤖 AI 应用服务 | ⚙️ 技术支持服务 |
+|:---|:---|
+| 主流 AI 应用安装、配置及使用指导。 | 从入门安装到进阶环境搭建。 |
+| - Claude | - 💻 代理客户端安装 |
+| - ChatGPT | - 🔧 机场订阅配置 |
+| - Sora | - 🌐 网络环境搭建 |
+| - Grok | - 🔗 代理链路优化 |
+| - 更多 AI 应用持续更新 | - 🤝 一对一技术支持 |
+
+---
+
+## 📢 CONTACT US · 联系我们
+
+<p align="center">
+  欢迎联系 AIR Kxsw，获取服务信息与技术支持。
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="50%">
+
+**💬 微信联系**
+
+<img src="./assets/wechat-qr.webp" width="110" alt="微信二维码">
+
+<sub>扫码添加 · 一对一咨询</sub>
+
+</td>
+<td align="center" width="50%">
+
+**✈️ Telegram 频道**
+
+<a href="https://t.me/Air_Kxsw">
+<img src="https://img.shields.io/badge/Join_Telegram-立即加入-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="加入 Telegram 频道">
+</a>
+
+<sub>公告 · 更新 · 技术分享</sub>
+
+[https://t.me/Air_Kxsw](https://t.me/Air_Kxsw)
+
+</td>
+</tr>
+</table>
+
+---
+
+<p align="center">
+  <b>AIR Kxsw</b><br>
+  NETWORK · RESIDENTIAL IP · AI SOLUTIONS<br>
+  <sub>网络代理 · ISP 住宅 IP · AI 应用一站式服务</sub><br>
+  <sub>请遵守所在地法律法规及相关平台服务条款。</sub>
+</p>
+
+---
