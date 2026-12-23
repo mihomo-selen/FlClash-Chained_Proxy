@@ -161,6 +161,7 @@ function main(config) {
 FlClash 从 v0.9.6 起改用 [Concord 内核](https://github.com/concord-net/concord)，原教程的 mihomo 校验结果不适用。8 种组合已用示例订阅在 v0.9.7 对应的 Concord 源码上完成脚本执行和配置加载，全部通过，无警告。该校验在 Linux 上进行，为适配较旧的编译器调整过构建文件，且不包含 FlClash 应用设置的覆盖。
 
 本方案已在安卓真机上验证。不同机场和住宅代理的情况有差异，请仍按上面的步骤检查出口 IP 和泄漏。
+参考：[原教程 imqixia/howtoisp](https://github.com/imqixia/howtoisp) · [Mihomo dialer-proxy 文档](https://wiki.metacubex.one/en/config/proxies/dialer-proxy/) · [Clash Verge Rev 脚本文档](https://www.clashverge.dev/guide/script.html) · [FlClash 项目源码](https://github.com/chen08209/FlClash) · [FlClash v0.9.7 Release](https://github.com/chen08209/FlClash/releases/tag/v0.9.7) · [Concord 内核](https://github.com/chen08209/FlClash)
 
 ---
 
